@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AW_ACTIVIDAD 6 DannaManrique</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Oswald",sans-serif;
+}
+
+main{
+    width:100%;
+    min-height:100vh;
+    padding:25px;
+    display:flex;
+    flex-direction:column;
+    background-color:#012030;
+    
+}
+header{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content: flex-start;
+    background-image: url(descarga.jpg);
+
+}
+
+
+header ul {
+    list-style: none; 
+    display: flex;    
+    gap: 80px; 
+     margin:0 auto;
+    padding:0;
+}
+
+#logo{
+    max-width:150px;
+}
+
+.Menu{
+    display:flex;
+    flex-direction:row;
+
+}
+
+.Menu li{
+    list-style:none;
+
+}
+
+.Menu li a{
+    text-decoration:none;
+    font-weight:400;
+    color: black;
+    margin-left:40px;
+}
+
+#contenido{
+    width:80%;
+    display:flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    margin: 0 auto;
+    gap: 50px;
+    align-items: center;
+}
+
+#contenido #textbox{
+    max-width:600px;
+}
+
+#contenido #textbox h2,h3{
+color: white;
+font-size:2.5em;
+line-height:1.5em;
+font-weight:800;
+text-transform:uppercase;
+}
+
+#contenido #textbox p{
+color: white;
+}
+
+#contenido #textbox a{
+    display:inline-block;
+    background-color:#fff;
+    color:black;
+    letter-spacing:1px;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+#imgbox{
+        max-width:20px;
+    
+}
+
+@media(max-width:900px){
+    .navegacion li a{
+    color:red;    
+}
+
+#contenido #imgBox{
+ /*visibility: hidden;*/
+ display:none;   
+}
+}
+
+ footer{
+                background-color: #45C4B0;
+                text-align: center;
+                color:black;
+                padding: 10px;
+            }
+            .social-icons{
+                margin-top: 10px;
+                background-color:#45C4B0;
+                
+            }
+            .social-icons a{
+                color: black;
+                margin: 0 10px;
+                font-size: 1.5em;
+            }
+</style>
+
+</head>
+<body>
+    <main>
+        <header>
+        
+            <a href="index6.html">
+                <img id="logo" src="logoidiomas.png" alt="logo Academia">
+            </a>
+            <div class="toggleMenu"></div>
+                <ul class="Menu">
+                    <li><a href="index6.html">INICIO</a></li>
+                    <li><a href="cursos.html">CURSOS</a></li>
+                    <li><a href="inscripcion.html">INSCRIPCION</a></li>
+                </ul>
+        </header>
+     <article id="contenido">
+        <div id="textbox">
+            <h2>"INGLES"</span></h2>
+            <br>
+            <P>¿Eres principiante absoluto (Nivel A1)? Este curso está diseñado para ti. Nuestro objetivo es que alcances rápidamente el Nivel A2 Básico, permitiéndote manejar comunicaciones esenciales del día a día. El programa tiene una duración estimada de 3 meses (48 horas lectivas) y se imparte en modalidad Online en Vivo con profesores certificados. Hacemos un gran énfasis en la conversación práctica y el vocabulario clave para viajes y entornos laborales. ¡Empieza a comunicarte desde la primera semana!</P>
+            <br>
+            <a href="inscripcion.html">INCRIBIRSE</a>
+        </div>
+        <div id="imgbox">
+            <img src="personainglesm.png" alt="persona ingles">
+        </div>
+        <div id="textbox">
+            <h3>"ALEMAN"</span></h3>
+            <br>
+            <P>Si buscas una introducción sólida al alemán (Nivel A1.1), este es tu curso. En 4 meses (60 horas lectivas), te guiaremos para que domines la gramática básica y puedas presentarte con fluidez, alcanzando el Nivel A1 Completo. La enseñanza es Presencial, en grupos reducidos, con un enfoque claro en la correcta pronunciación y la estructura de las frases. Además, cubrimos aspectos de la cultura de negocios alemana para darte una ventaja profesional. ¡Da el primer paso hacia tu certificación oficial!</P>
+            <br>
+            <a href="inscripcion.html">INCRIBIRSE</a>
+        </div>
+        <div id="imgbox">
+            <img src="personaleman.png" alt="persona aleman">
+        </div>
+        <div id="textbox">
+            <h3>"FRANCES"</span></h3>
+            <br>
+            <P>Para quienes parten desde cero (Nivel A1), nuestro curso "Le Début" te invita a sumergirte en la lengua francesa. En aproximadamente 3.5 meses (56 horas lectivas), adquirirás la fluidez básica para manejar diálogos y expresiones comunes, acercándote al Nivel A2 Inicial. Ofrecemos una modalidad Híbrida (clases en vivo con acceso a una plataforma de práctica 24/7). Nos enfocamos intensamente en la fonética y el acento parisino, además de enseñarte las expresiones clave para viajes y cortesía. ¡Vive la belleza del francés y prepárate para viajar!</P>
+            <br>
+            <a href="inscripcion.html">INCRIBIRSE</a>
+        </div>
+        <div id="imgbox">
+            <img src="personafrances.png" alt="persona frances">
+        </div>
+    </article>
+    </main>
+
+    <FOOter>
+                <P> &copy; 2030 WEB Global Lingua | Contacto: globalLingua8@gmail.com</P>
+                <section class="social-icons"> 
+                <a href="https://www.facebook.com/danna.manrique.77" target="_blank">
+                    <img src="facebook.png" alt="fb"></a>
+                <a href="" target="_blank">
+                    <img src="instagram.png" alt="insta"></a></li>
+                <a href="" target="_blank">
+                    <img src="twitter.png" alt="tw"></a></li>
+            </section>
+ </FOOter>
+</body>
+</html>

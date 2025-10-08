@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AW_ACTIVIDAD 6 DannaManrique</title>
+
+    <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Oswald",sans-serif;
+}
+
+main{
+    width:100%;
+    min-height:25vh;
+    padding:25px;
+    display:flex;
+    flex-direction:column;
+    background-color:#012030;
+    }
+
+    header{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content: flex-start;
+    background-image: url(descarga.jpg);
+}
+
+header ul {
+    list-style: none; 
+    display: flex;    
+    gap: 80px; 
+     margin:0 auto;
+    padding:0;
+}
+
+#logo{
+    max-width:150px;
+}
+
+.Menu{
+    display:flex;
+    flex-direction:row;
+}
+
+.Menu li{
+    list-style:none;
+}
+
+.Menu li a{
+    text-decoration:none;
+    font-weight:400;
+    color: black;
+    margin-left:40px;
+}
+
+footer{
+                background-color: #45C4B0;
+                text-align: center;
+                color:black;
+                padding: 10px;
+            }
+            .social-icons{
+                margin-top: 10px;
+                background-color:#45C4B0;
+                
+            }
+            .social-icons a{
+                color: black;
+                margin: 0 10px;
+                font-size: 1.5em;
+            }
+
+ fieldset{
+                margin: 0 50px;
+                color: black;
+                border-left: 15px groove #45C4B0;   
+            }
+            h1{
+                margin: 0 50px;
+                color: black;
+            }
+       .boton-enviar {
+            width: 100%; 
+            text-align: center;
+            width: 100%;
+            margin-top: 20px;
+            margin-bottom: 20px;
+       }
+
+    </style>
+</head>
+<body>
+ <main>
+        <header>
+        
+            <a href="index6.html">
+                <img id="logo" src="logoidiomas.png" alt="logo Academia">
+            </a>
+            <div class="toggleMenu"></div>
+                <ul class="Menu">
+                    <li><a href="index6.html">INICIO</a></li>
+                    <li><a href="cursos.html">CURSOS</a></li>
+                    <li><a href="inscripcion.html">INSCRIPCION</a></li>
+                </ul>
+        </header>
+
+ </main>
+ <br>
+ <br>
+ <article id="contenido">
+        <h1>INSCRIPCION</h1>
+        <form action="" method="post">
+<fieldset>
+        <legend>Datos Personales</legend>
+        <br>
+<label for="nombre">Nombres</label>
+<input type="text" name ="nombre" placeholder="Ingresa tus nombres" required>
+<label for="apellido">Apellidos</label>
+<input type="text" name ="apellido" placeholder="Ingresa tus apellidos" required>
+<br><br>
+<label for="edad">Edad</label>
+<input type="number" name ="Edad" placeholder="Ingresa tu edad" min="0" max="100">
+<label for="curp">Curp</label>
+<input type="text" name ="Curp" placeholder="Ingresa tu curp" min="0" max="18">
+<br><br>
+<label for="fecha">Fecha de nacimiento:</label>
+<input type="date" name ="fecha">
+<br><br>
+<label for="correo">Correo</label>
+<input type="text" name ="Correo" placeholder="Ingresa tu correo electronico">
+<label for="contra">contraseña:</label>
+<input type="password" name ="contra" placeholder="Ingresa tu contraseña" min="0" max="10">
+<br><br>
+<label for="foto">foto:</label>
+<input type="file" name ="foto">
+<br><br>
+<label for="gen">Genero:</label>
+<input type="radio" name ="gen"> femenino
+<input type="radio" name ="gen"> masculino
+<input type="radio" name ="gen"> No binario
+</fieldset>
+<br>
+<fieldset>
+    <legend> CURSO:</legend>
+    <br>
+    <label for="curs">Idioma:</label>
+<input type="checkbox" name ="curs"> Ingles
+<input type="checkbox" name ="curs"> Frances
+<input type="checkbox" name ="curs"> Aleman 
+<br>
+<br>
+<label for="sucursales">Sucursal</label>
+<select name ="sucursales" id="Sucursal"> 
+    <option value="1">Leon</option>
+        <option value="2">Guanajuato</option>
+            <option value="3">Queretaro</option>
+                <option value="4">Salamanca</option>
+                    <option value="5">jalisco</option>
+                        <option value="6">Mexico</option>
+                            <option value="7">Guadalajara</option>
+</select>
+<br>
+<br>
+<label for="exam">Ocupas examen de nivelacion?</label>
+<input type="radio" name ="exam"> Si
+<input type="radio" name ="exam"> No
+</fieldset>
+<br>
+<div class="boton-enviar">
+    <input type="submit" value="enviar">
+</div>
+</form>
+
+    </article>
+ <FOOter>
+                <P> &copy; 2030 WEB Global Lingua | Contacto: globalLingua8@gmail.com</P>
+                <section class="social-icons"> 
+                <a href="https://www.facebook.com/danna.manrique.77" target="_blank">
+                    <img src="facebook.png" alt="fb"></a>
+                <a href="" target="_blank">
+                    <img src="instagram.png" alt="insta"></a></li>
+                <a href="" target="_blank">
+                    <img src="twitter.png" alt="tw"></a></li>
+            </section>
+ </FOOter>    
+</body>
+</html>
